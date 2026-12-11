@@ -1,0 +1,13 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# /portfolio is a React Router path. force stays false so existing files
+# such as /app-ads.txt are served instead of index.html.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false
